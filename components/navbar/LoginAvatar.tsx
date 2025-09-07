@@ -39,7 +39,10 @@ export const LoginAvatar = ({ userInfo , langName, liStyles, closeMenu, }: any) 
                         <DropdownItem
                         key="logout"
                         color="primary"
-                        onClick={() => signOut({ callbackUrl: `${window.location.origin}`, })}
+                        onClick={() => {
+                            signOut({ callbackUrl: `${window.location.origin}`, })
+                            sessionStorage.removeItem('session')
+                        }}
                         >
                             Log Out
                         </DropdownItem>

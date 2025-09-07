@@ -75,18 +75,16 @@ export async function GET(req: NextRequest) {
 
 export async function PUT(req: NextRequest) {
   try {
-    const session = await getServerSession(authOptions);
-    // const test = null;
-    // test.a = 0;
+    // const session = await getServerSession(authOptions);
     const lang = headers().get('Lang')
-    if (!session) {
-      const result = {
-        code: ResultEnum.TOKEN_OVERDUE,
-        data: {},
-        msg: ResultMessageEnum.TOKEN_OVERDUE
-      }
-      return NextResponse.json(result);
-    }
+    // if (!session) {
+    //   const result = {
+    //     code: ResultEnum.TOKEN_OVERDUE,
+    //     data: {},
+    //     msg: ResultMessageEnum.TOKEN_OVERDUE
+    //   }
+    //   return NextResponse.json(result);
+    // }
     const body = await req.json();
     const payload = {
       ...body,

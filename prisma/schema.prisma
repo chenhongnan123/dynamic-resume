@@ -34,6 +34,7 @@ model User {
   hireLink   String?   // 招聘链接
   fileName   String?   // 个人简介文件名称
   filePath   String?   // 个人简介文件下载地址
+  password   String?   // 密码
 }
 
 model ProjectExp {

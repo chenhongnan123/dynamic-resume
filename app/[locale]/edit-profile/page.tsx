@@ -13,7 +13,11 @@ import { useTranslation } from 'react-i18next';
 import { useSession } from "next-auth/react";
 
 export default function EditProfile() {
-    const { data: session } = useSession();
+    let { data: session } = useSession();
+    const clientSession = sessionStorage.getItem('session')
+    if (!session && clientSession) {
+      session = JSON.parse(clientSession);
+    }
     const userInfo = session?.user;
     const { i18n } = useTranslation();
     const langName = i18n.language;
@@ -28,7 +32,7 @@ export default function EditProfile() {
     }
     useEffect(() => {
       init()
-    }, [userInfo]);
+    }, []);
     return userProfile ? <>
         <Profile userProfile={userProfile} setUserProfile={setUserProfile} init={init}/>
         <Skills userProfile={userProfile} setUserProfile={setUserProfile} init={init}/>

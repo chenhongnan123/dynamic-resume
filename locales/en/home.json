@@ -37,7 +37,13 @@
     "close": "Close",
     "confirm": "Confirm",
     "addItem": "Add Item",
-    "deleteItem": "Delete Item"
+    "deleteItem": "Delete Item",
+    "account": "Account",
+    "password": "Password",
+    "regist": "Regist",
+    "login": "Login",
+    "loginWithGitHub": "Login with Github",
+    "loginTitle": "Login to dynamic resume"
   },
   "footer": {
     "poweredBy": "Powered By"

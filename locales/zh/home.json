@@ -37,7 +37,10 @@
     "close": "关闭",
     "confirm": "确认",
     "addItem": "新增经历",
-    "deleteItem": "删除经历"
+    "deleteItem": "删除经历",
+    "account": "账号",
+    "password": "密码",
+    "regist": "注册"
   },
   "footer": {
     "poweredBy": "Powered By"

@@ -41,7 +41,12 @@ let homeViewFlag = localStorage.getItem('homeViewFlag');
 let editPageViewFlag = localStorage.getItem('editPageViewFlag');
 
 export const Navbar = () => {
-  const { data: session } = useSession();
+  let { data: session } = useSession();
+  console.log(session, 'session');
+  const clientSession = sessionStorage.getItem('session')
+  if (!session && clientSession) {
+    session = JSON.parse(clientSession);
+  }
   const userInfo = session?.user;
   const { t, i18n } = useTranslation();
   const liStyles = "flex flex-col gap-2 text-sm font-medium text-inherit";

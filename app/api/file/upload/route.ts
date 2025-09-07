@@ -9,15 +9,15 @@ import { authOptions } from "@/lib/auth";
 
 export async function POST(req: NextRequest) {
   try {
-    const session = await getServerSession(authOptions);
-    if (!session) {
-      const result = {
-        code: ResultEnum.TOKEN_OVERDUE,
-        data: {},
-        msg: ResultMessageEnum.TOKEN_OVERDUE
-      }
-      return NextResponse.json(result);
-    }
+    // const session = await getServerSession(authOptions);
+    // if (!session) {
+    //   const result = {
+    //     code: ResultEnum.TOKEN_OVERDUE,
+    //     data: {},
+    //     msg: ResultMessageEnum.TOKEN_OVERDUE
+    //   }
+    //   return NextResponse.json(result);
+    // }
     const formData = await req.formData();
     const file = formData.get("file") as File;
     // 将文件保存到服务器的文件系统中

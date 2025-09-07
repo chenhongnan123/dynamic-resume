@@ -40,10 +40,12 @@ export default async function Home({
   children: React.ReactNode;
 }) {
   const { t, resources } = await initTranslations(locale, i18nNamespaces);
-  // const userInfo = await getCurrentUser();
   const session = await getServerSession(authOptions) as any;
-  // const session = await getServerSession();
-  // console.log(resources, 'resources')
+  // const clientSession = window.sessionStorage.getItem('session')
+  // if (!session && clientSession) {
+  //   session = JSON.parse(clientSession);
+  // }
+  // console.log(session, 'session')
   return (
     <TranslationsProvider
     namespaces={i18nNamespaces}

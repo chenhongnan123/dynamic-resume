@@ -80,16 +80,16 @@ export async function GET(req: NextRequest) {
 
 export async function POST(req: NextRequest) {
   try {
-    const session = await getServerSession(authOptions);
+    // const session = await getServerSession(authOptions);
     const lang = headers().get('Lang')
-    if (!session) {
-      const result = {
-        code: ResultEnum.TOKEN_OVERDUE,
-        data: {},
-        msg: ResultMessageEnum.TOKEN_OVERDUE
-      }
-      return NextResponse.json(result);
-    }
+    // if (!session) {
+    //   const result = {
+    //     code: ResultEnum.TOKEN_OVERDUE,
+    //     data: {},
+    //     msg: ResultMessageEnum.TOKEN_OVERDUE
+    //   }
+    //   return NextResponse.json(result);
+    // }
     const body = await req.json();
     const payload = body.map((item: ProjectExpType) => {
       const obj = {
