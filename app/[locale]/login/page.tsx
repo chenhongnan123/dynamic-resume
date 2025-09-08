@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { useState, useMemo } from 'react';
 import { Input } from "@nextui-org/react"
 import { httpPost, httpGet } from "@/lib/api";
+import Link from "next/link";
 
 export default function Login() {
     const loginWidthGithub = async () => {
@@ -13,7 +14,8 @@ export default function Login() {
         callbackUrl: `${window.location.origin}`, // 设置登录成功后的回调地址
       });
     };
-    const { t } = useTranslation();
+    const { t, i18n } = useTranslation();
+    const langName = i18n.language;
     const inputStyles = 'block w-full rounded-md border-0 px-3.5 py-2 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6'
     const [account, setAccount] = useState('');
     const [password, setPassword] = useState('');
@@ -77,7 +79,6 @@ export default function Login() {
           setPassword(value);
       }}
       className="w-full md:w-96 mt-5"
-      autoFocus
       />
       <Button
       color="primary"
@@ -101,5 +102,12 @@ export default function Login() {
       >
         {t('profile.loginWithGitHub')}
       </Button>
+      
+      <div className="mt-4 text-center">
+        <span className="text-gray-600">{t('profile.noAccount')} </span>
+        <Link href={`/${langName}/register`} className="text-blue-600 hover:text-blue-800 underline">
+          {t('profile.register')}
+        </Link>
+      </div>
     </section>
   }

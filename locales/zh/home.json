@@ -40,7 +40,26 @@
     "deleteItem": "删除经历",
     "account": "账号",
     "password": "密码",
-    "regist": "注册"
+    "regist": "注册",
+    "register": "注册",
+    "registerTitle": "注册动态简历账号",
+    "username": "用户名",
+    "email": "邮箱",
+    "confirmPassword": "确认密码",
+    "usernameRequired": "请输入用户名",
+    "usernameMinLength": "用户名至少3个字符",
+    "passwordRequired": "请输入密码",
+    "passwordMinLength": "密码至少6个字符",
+    "confirmPasswordRequired": "请确认密码",
+    "passwordMismatch": "两次输入的密码不一致",
+    "emailInvalid": "请输入有效的邮箱地址",
+    "registerSuccess": "注册成功",
+    "registerFailed": "注册失败",
+    "alreadyHaveAccount": "已有账号？",
+    "noAccount": "没有账号？",
+    "login": "登录",
+    "loginWithGitHub": "使用GitHub账号登录",
+    "loginTitle": "登录动态简历"
   },
   "footer": {
     "poweredBy": "Powered By"
