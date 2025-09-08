@@ -86,6 +86,13 @@ export default function Login() {
       >
         {t('profile.login')}
       </Button>
+      {/* <Button
+      color="primary"
+      className="w-full md:w-96 text-xl mt-5"
+      onClick={login}
+      >
+        {t('profile.regist')}
+      </Button> */}
       <Button
       color="default"
       startContent={<BsGithub/>}
